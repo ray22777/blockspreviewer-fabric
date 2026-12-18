@@ -79,7 +79,10 @@ public class PreviewRenderer {
 							long uv = quad.packedUV(v);
 							float u = Float.intBitsToFloat((int)(uv >>> 32));
 							float vf = Float.intBitsToFloat((int)(uv & 0xFFFFFFFFL));
-							int c = instance.getColor(v);
+							int c = instance.getColor(
+									//? if <26.4
+									//v
+							);
 							float r = ARGB.redFloat(c);
 							float g = ARGB.greenFloat(c);
 							float b = ARGB.blueFloat(c);
@@ -274,11 +277,11 @@ public class PreviewRenderer {
                 return original.setUv2(u, v);
             }
 			//?if >=26.3{
-	        /*@Override
+	        @Override
 			public VertexConsumer setUv3(float u, float v) {
 				return null;
 			}
-			*///?}
+			//?}
 			@Override
             public VertexConsumer setNormal(PoseStack.Pose pose, float x, float y, float z) {
                 return original.setNormal(pose, x, y, z);

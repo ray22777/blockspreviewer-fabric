@@ -20,7 +20,7 @@ name = "tricube"
 url = "https://github.com/ghost"
 
 [fabric]
-deps.fabric-loader = "0.19.2"
+deps.fabric-loader = "0.20.1"
 deps.craft-config = "1.1.6"
 
 [fabric."1.20.1"]
@@ -56,6 +56,13 @@ deps.craft-config = "1.1.13"
 deps.minecraft = "26.3"
 deps.fabric-api = "0.165.2+26.3"
 deps.modmenu = "21.0.0"
+
+
+[fabric."26.4"]
+deps.craft-config = "1.1.15"
+deps.minecraft = "26.4"
+deps.fabric-api = "0.169.2+26.4"
+deps.modmenu = "22.0.0-beta.2"
 
 [forge]
 deps.craft-config = "1.1.6"
